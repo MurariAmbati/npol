@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <style>
+      .logo-shape {
+        fill: #1e40af;
+        stroke: none;
+      }
+    </style>
+  </defs>
+  <!-- Star-like geometric pattern -->
+  <g transform="translate(200,200)">
+    <!-- Outer diamond points -->
+    <path class="logo-shape" d="M0,-120 L30,-30 L120,0 L30,30 L0,120 L-30,30 L-120,0 L-30,-30 Z"/>
+    
+    <!-- Inner geometric pattern -->
+    <g>
+      <!-- Central circle with pattern -->
+      <circle class="logo-shape" cx="0" cy="0" r="40"/>
+      
+      <!-- Inner star pattern -->
+      <g>
+        <path class="logo-shape" d="M0,-35 L10,-10 L35,0 L10,10 L0,35 L-10,10 L-35,0 L-10,-10 Z"/>
+      </g>
+      
+      <!-- Radiating lines -->
+      <g stroke="#1e40af" stroke-width="2" fill="none">
+        <line x1="0" y1="-60" x2="0" y2="-45"/>
+        <line x1="42" y1="-42" x2="32" y2="-32"/>
+        <line x1="60" y1="0" x2="45" y2="0"/>
+        <line x1="42" y1="42" x2="32" y2="32"/>
+        <line x1="0" y1="60" x2="0" y2="45"/>
+        <line x1="-42" y1="42" x2="-32" y2="32"/>
+        <line x1="-60" y1="0" x2="-45" y2="0"/>
+        <line x1="-42" y1="-42" x2="-32" y2="-32"/>
+      </g>
+      
+      <!-- Small decorative elements -->
+      <g fill="#1e40af">
+        <circle cx="0" cy="-25" r="2"/>
+        <circle cx="18" cy="-18" r="2"/>
+        <circle cx="25" cy="0" r="2"/>
+        <circle cx="18" cy="18" r="2"/>
+        <circle cx="0" cy="25" r="2"/>
+        <circle cx="-18" cy="18" r="2"/>
+        <circle cx="-25" cy="0" r="2"/>
+        <circle cx="-18" cy="-18" r="2"/>
+      </g>
+    </g>
+    
+    <!-- Corner decorative elements -->
+    <g fill="#1e40af">
+      <path d="M70,-70 L80,-65 L75,-55 L65,-60 Z"/>
+      <path d="M70,70 L65,60 L75,55 L80,65 Z"/>
+      <path d="M-70,70 L-80,65 L-75,55 L-65,60 Z"/>
+      <path d="M-70,-70 L-65,-60 L-75,-55 L-80,-65 Z"/>
+    </g>
+  </g>
+</svg>
